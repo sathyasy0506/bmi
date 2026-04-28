@@ -42,8 +42,8 @@ A web app that calculates your BMI and gives you a personalised diet plan based 
 ## Run Locally
 
 ```bash
-git clone https://github.com/sathyasy0506/bmi-diet-planner.git
-cd bmi-diet-planner
+git clone https://github.com/sathyasy0506/bmi.git
+cd bmi
 npm install
 npm run dev
 ```
